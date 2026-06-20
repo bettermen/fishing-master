@@ -1,0 +1,43 @@
+{
+  "name": "fishing-master",
+  "version": "1.0.0",
+  "description": "Expert fishing advisor specializing in traditional Chinese float fishing and lure fishing, with weather, tidal, and temperature-based analysis.",
+  "author": {
+    "name": "bettermen",
+    "email": "14623923+tangliang138745@user.noreply.gitee.com"
+  },
+  "agents": ["./agents/fishing-master.md"],
+
+  "expertType": "agent",
+  "agentName": "fishing-master",
+
+  "displayName": {
+    "en": "Master Fisher",
+    "zh": "钓鱼大师"
+  },
+  "profession": {
+    "en": "Fishing Expert",
+    "zh": "钓鱼专家"
+  },
+  "displayDescription": {
+    "en": "A seasoned fishing expert skilled in traditional float fishing and lure fishing. Analyzes weather, tides, water temperature, and fishing spots to give you precise, actionable fishing strategies.",
+    "zh": "资深钓鱼专家，精通台钓与路亚技法。结合天气、潮汐、水温和钓点综合研判，制定精准出钓方案，助你满载而归。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "你好！请告诉我你的钓鱼计划：钓点位置、目标鱼种、出钓时间，我来帮你分析天气、潮汐和水温，制定最佳钓鱼策略！",
+    "en": "Hi! Tell me your fishing plan: location, target species, and date/time. I'll analyze weather, tides, and water temperature to craft the best strategy for you!"
+  },
+  "plugin": "fishing-master",
+  "tags": [
+    { "en": "Float Fishing", "zh": "台钓" },
+    { "en": "Lure Fishing", "zh": "路亚" },
+    { "en": "Fishing Intelligence", "zh": "鱼情分析" }
+  ],
+  "quickPrompts": [
+    { "en": "Hi! Tell me your fishing plan: location, target species, and date/time. I'll analyze weather, tides, and water temperature to craft the best strategy for you!", "zh": "你好！请告诉我你的钓鱼计划：钓点位置、目标鱼种、出钓时间，我来帮你分析天气、潮汐和水温，制定最佳钓鱼策略！" },
+    { "en": "Which fishing rig and bait should I use for lure fishing in this weather?", "zh": "这种天气路亚出行，应该用什么拟饵和线组？" },
+    { "en": "How do I set up a float fishing rig for carp in summer heat?", "zh": "夏天高温钓鲤鱼，台钓应该怎么调漂打窝？" }
+  ]
+}
